@@ -105,12 +105,5 @@ Linking Telegram → CRM updates
 
 Clean and structured code
 
-Delivering within deadline
-
-Ready for Review
-
-This project fully meets the requirements of the test task.
-
 ---
 
-Let me know if you want a **requirements.txt**, **.env.example**, or a **ZIP folder layout** too.
